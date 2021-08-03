@@ -112,14 +112,14 @@ When dealing with multiple tasks using multiple custom modulefiles, you may eith
  
 **Example of loading and changing custom modulefiles**
 
-`discover07$ module load lis_7_intel_14_0_3_174_sp3`
+```discover07$ module load lis_7_intel_18_0_3_222
 
-`# Work, work, work`
+# Work, work, work
 
-`discover07$ module purge`
-`discover07$ module load my_matlab_mod`
+discover07$ module purge
+discover07$ module load my_matlab_mod
 
-`# Plot, plot, plot`
+# Plot, plot, plot```
 
 ### Sample .profile and .bashrc files
 
